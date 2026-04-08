@@ -1,0 +1,6 @@
+tcId,username,password,rememberMe,expectedError
+TC-LOGIN-01: Login with valid credentials,user246,Admin@123,false,
+TC-LOGIN-02: Login with incorrect password,user246,wrongpass,false,error
+TC-LOGIN-03: Login with non-existing username,nonexistentuser,Admin@123,false,error
+TC-LOGIN-04: Login with Remember Me checked,user246,Admin@123,true,
+TC-LOGIN-05: Login without Remember Me checked,user246,Admin@123,false,

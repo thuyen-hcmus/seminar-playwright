@@ -1,0 +1,9 @@
+tcId,username,password,expectedError
+TC-REG-01: Register with empty username,,Test1234,empty_username
+TC-REG-02: Register with password missing uppercase letter,testuser02,test1234,invalid_password
+TC-REG-03: Register with password missing lowercase letter,testuser03,TEST1234,invalid_password
+TC-REG-04: Register with password missing number,testuser04,Testabcd,invalid_password
+TC-REG-05: Register with password less than 8 characters,testuser05,Te1,invalid_password
+TC-REG-06: Register with valid information,testuser10,Test1234,
+TC-REG-07: Register with password exactly 8 characters (boundary),testuser11,Abcdef1x,
+TC-REG-08: Register with existing username,testuser12,Test1234,duplicate_username
